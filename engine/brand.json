@@ -1,0 +1,17 @@
+{
+  "_comment": "Brand registry. Paths are relative to the studio root. Logos are PROTECTED: never edit the files, never regenerate.",
+  "requiredLogos": ["dmc", "acs"],
+  "defaultLogos": ["future_school", "dmc", "acs"],
+  "logoOrder": "left→right: future_school, mega_prep (when instructed), dmc, acs",
+  "logos": {
+    "acs":           { "name": "ACS",               "file": "BRAND_ASSETS/ACS/ACS_logo_white_700x287.png", "status": "extracted from reference PDF (700×287) — replace with original master file" },
+    "dmc":           { "name": "DMC Dreamers",      "file": "BRAND_ASSETS/DMC_Dreamers/DMC_Dreamers_logo_500x544.png", "status": "extracted from reference PDF (500×544) — replace with original master file" },
+    "future_school": { "name": "ACS Future School", "file": "BRAND_ASSETS/Future_School/ACS_Future_School_logo_300x370.png", "status": "extracted from reference PDF (300×370) — replace with original master file" },
+    "mega_prep":     { "name": "Mega Prep",         "file": "BRAND_ASSETS/Mega_Prep/Mega_Prep_logo.png", "status": "NOT YET SUPPLIED" }
+  },
+  "defaultMeta": {
+    "presenter": { "name": "Dr. Tofael Ahmed", "line": "DMC  •  জাতীয় মেধায় ৫ম", "photo": "@/BRAND_ASSETS/Presenter/Dr_Tofael_Ahmed_portrait_1400.png" },
+    "partnerLine": "ACS  ×  DMC Dreamers  ×  AFS"
+  },
+  "qc": { "minBodyPx": 22, "minFooterPx": 18 }
+}

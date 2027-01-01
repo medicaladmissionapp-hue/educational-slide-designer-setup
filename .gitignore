@@ -1,0 +1,17 @@
+# Build output (regenerate with: bash engine/studio.sh build <deck.json>)
+build/
+4K_EXPORTS/*
+!4K_EXPORTS/.gitkeep
+*.pptx
+*.zip
+# Derived source index (regenerate with: python3 -I engine/source_index.py add <pdf> ...)
+SOURCE_INDEX/*
+!SOURCE_INDEX/README.md
+# Packages, secrets, OS junk
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+.DS_Store
